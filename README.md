@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=650&lines=Full-stack+developer+in+Winnipeg%2C+Canada;Python+%E2%80%A2+TypeScript+%E2%80%A2+Java+%E2%80%A2+React;Machine+learning+%E2%80%A2+Computer+vision+%E2%80%A2+LLMs;5+live+apps+%E2%80%94+try+them+below" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=650&lines=Full-stack+developer+in+Winnipeg%2C+Canada;Python+%E2%80%A2+TypeScript+%E2%80%A2+Java+%E2%80%A2+React;Machine+learning+%E2%80%A2+Computer+vision+%E2%80%A2+LLMs;4+live+apps+%E2%80%94+try+them+below" alt="Typing intro" />
 </div>
 
 <div align="center">
@@ -22,7 +22,7 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
 
 - 🔭 Right now I'm working on **SmartBiz**, an AI helper for people starting their first business in Canada
 - 🧠 I'm most interested in **machine learning, computer vision and LLM apps**
-- 🚀 I like to **ship** things: 5 of my projects are live, so you can try them without installing anything
+- 🚀 I like to **ship** things: 4 of my projects are live, so you can try them without installing anything
 - 🤝 I'm looking for **Summer 2027 software / AI internships**, freelance work and startup projects
 
 ---
@@ -37,9 +37,8 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
 | 📄 **AI Resume Analyzer** | Scores your resume against a job post and tells you what to fix | [Open app](https://dhruv-resume-analyzer.streamlit.app/) |
 | 🏋️ **AI Gym Coach** | Watches your exercise through the webcam, counts reps and checks form | [Open app](https://dhruv-ai-gym-coach.streamlit.app/) |
 | 🎨 **StyleForge AI** | Repaints any photo in the style of a famous painting | [Open app](https://dhruv-styleforge-ai.streamlit.app/) |
-| 🎓 **SmartAttend** | Classroom attendance with a GPS check and a teacher's code | [Open app](https://student-attendance-system-m.vercel.app/login) |
 
-<sub>The Streamlit apps run on a free host. If one is asleep, click the button to wake it and give it about 30 seconds.</sub>
+<sub>These run on a free host. If an app is asleep, click the button to wake it and give it about 30 seconds.</sub>
 
 </div>
 
@@ -102,7 +101,7 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3>🎨 <a href="https://github.com/dhruv123shah/styleforge-ai">StyleForge AI</a></h3>
       <p><em>Turn any photo into a painting in seconds</em></p>
       <p>Pick a photo and an artwork, and StyleForge repaints your photo in that style. It uses a fast neural style transfer method (AdaIN), so it takes about 2–3 seconds on a normal computer instead of minutes. A slider controls how strong the style is.</p>
@@ -112,18 +111,6 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
         <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
       </p>
       <a href="https://dhruv-styleforge-ai.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-28a745?style=flat-square&logo=streamlit&logoColor=white"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/dhruv123shah/student-attendance-system">SmartAttend</a></h3>
-      <p><em>Stopping "can you mark me present?"</em></p>
-      <p>A classroom attendance prototype. To mark yourself present, you take a photo, your phone's GPS must show you're within 20 m of the classroom, and you enter the teacher's code. It has separate screens for students, teachers and admins.</p>
-      <p>🛠️ Prototype: the GPS check is real and tested; face matching and a database are next</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Geolocation_API-4285F4?style=flat-square&logo=googlemaps&logoColor=white"/>
-      </p>
-      <a href="https://student-attendance-system-m.vercel.app/login"><img src="https://img.shields.io/badge/Live_Demo-28a745?style=flat-square&logo=vercel&logoColor=white"/></a>
     </td>
   </tr>
 </table>
@@ -174,9 +161,7 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
 </div>
@@ -189,7 +174,7 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
 - **Make AI explain itself.** NeuroScope shows *why* it made each prediction, not just a number.
 - **Use real data where it matters.** SmartBiz pulls supplier names from the Canadian company registry instead of letting the AI invent them.
 - **Test it.** My projects have automated tests that run on GitHub with every push, so I know a change didn't break anything.
-- **Ship it.** An app people can click on beats a folder of code, which is why 5 of my projects are live.
+- **Ship it.** An app people can click on beats a folder of code, which is why 4 of my projects are live.
 - **Be honest about what's done.** If something is a prototype, the README says so.
 
 ---
@@ -197,7 +182,6 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
 ## 🔮 What's Next
 
 - 🌐 **SmartBiz:** put it online with a live demo, and add a finder for Canadian small business grants
-- 🎓 **SmartAttend:** add real face matching and a Supabase database so attendance is saved
 - 🏋️ **AI Gym Coach:** add more exercises and make it work smoothly on phones
 - 📄 **AI Resume Analyzer:** suggest a cover letter tailored to each job post
 - 🤝 **Open source:** start contributing fixes to open-source AI and Python projects
