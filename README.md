@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=650&lines=Full-stack+developer+in+Winnipeg%2C+Canada;Python+%E2%80%A2+TypeScript+%E2%80%A2+React;Machine+learning+%E2%80%A2+Computer+vision+%E2%80%A2+LLMs;5+live+apps+%E2%80%94+try+them+below" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=650&lines=Full-stack+developer+in+Winnipeg%2C+Canada;Python+%E2%80%A2+TypeScript+%E2%80%A2+Java+%E2%80%A2+React;Machine+learning+%E2%80%A2+Computer+vision+%E2%80%A2+LLMs;5+live+apps+%E2%80%94+try+them+below" alt="Typing intro" />
 </div>
 
 <div align="center">
@@ -66,7 +66,7 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
       <h3>🏢 <a href="https://github.com/dhruv123shah/SmartBiz">SmartBiz</a></h3>
       <p><em>An AI co-founder for first-time business owners in Canada</em></p>
       <p>Tell it your idea and budget, and SmartBiz writes a business plan, finds real Canadian suppliers from the government company registry, forecasts 12 months of cash flow, lists the registrations you need (CRA, GST/HST) and builds a pitch deck.</p>
-      <p>✅ React + Flask full-stack app &nbsp;•&nbsp; ✅ Real supplier data, not made-up names</p>
+      <p>✅ React + Flask full-stack app &nbsp;•&nbsp; ✅ Real supplier data, not made-up names &nbsp;•&nbsp; ✅ Tests + CI</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
         <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white"/>
@@ -117,7 +117,7 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
       <h3>🎓 <a href="https://github.com/dhruv123shah/student-attendance-system">SmartAttend</a></h3>
       <p><em>Stopping "can you mark me present?"</em></p>
       <p>A classroom attendance prototype. To mark yourself present, you take a photo, your phone's GPS must show you're within 20 m of the classroom, and you enter the teacher's code. It has separate screens for students, teachers and admins.</p>
-      <p>🛠️ Prototype: the GPS check is real; face matching and a database are next</p>
+      <p>🛠️ Prototype: the GPS check is real and tested; face matching and a database are next</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
         <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
@@ -138,6 +138,9 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
 **AI & Machine Learning**<br/>
@@ -153,15 +156,27 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 
-**Data & Tools**<br/>
+**Data & Databases**<br/>
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+
+**Cloud, DevOps & Testing**<br/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
 </div>
@@ -173,6 +188,7 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
 - **Start with a real problem.** Every project begins with "who is this for, and what's annoying them?"
 - **Make AI explain itself.** NeuroScope shows *why* it made each prediction, not just a number.
 - **Use real data where it matters.** SmartBiz pulls supplier names from the Canadian company registry instead of letting the AI invent them.
+- **Test it.** My projects have automated tests that run on GitHub with every push, so I know a change didn't break anything.
 - **Ship it.** An app people can click on beats a folder of code, which is why 5 of my projects are live.
 - **Be honest about what's done.** If something is a prototype, the README says so.
 
