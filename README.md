@@ -102,7 +102,7 @@ I'm a developer based in **Winnipeg, Manitoba** 🇨🇦. I like taking an every
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🎨 <a href="https://github.com/dhruv123shah/styleforge-ai">StyleForge AI</a></h3>
+      <h3>🎨 <a href="https://github.com/dhruv123shah/Styleforge-AI">StyleForge AI</a></h3>
       <p><em>Turn any photo into a painting in seconds</em></p>
       <p>Pick a photo and an artwork, and StyleForge repaints your photo in that style. It uses a fast neural style transfer method (AdaIN), so it takes about 2–3 seconds on a normal computer instead of minutes. A slider controls how strong the style is.</p>
       <p>
