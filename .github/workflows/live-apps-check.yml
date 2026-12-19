@@ -1,0 +1,28 @@
+name: Live apps check
+
+# Twice a week, open every live app and make sure it still works.
+# If anything is broken this run fails and GitHub emails the repo owner.
+on:
+  schedule:
+    - cron: "17 14 * * 1,4"   # Mondays and Thursdays, 14:17 UTC (8:17 am Winnipeg)
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/live-apps-check.yml"
+      - "scripts/check_live_apps.py"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install requests==2.34.2 playwright==1.66.1
+          python -m playwright install --with-deps chromium
+      - name: Check all live apps
+        run: python scripts/check_live_apps.py
